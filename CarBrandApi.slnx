@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="compose.yaml" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CarBrand.Api/CarBrand.Api.csproj" />
+    <Project Path="src/CarBrand.Application/CarBrand.Application.csproj" />
+    <Project Path="src/CarBrand.Domain/CarBrand.Domain.csproj" />
+    <Project Path="src/CarBrand.Infrastructure/CarBrand.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CarBrand.Tests/CarBrand.Tests.csproj" />
+  </Folder>
+</Solution>
